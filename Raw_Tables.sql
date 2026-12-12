@@ -1,3 +1,8 @@
+-- Raw layer for the Insurance demo (fake / sample data only).
+-- Run order: 1) Github_Integration.sql (optional)  2) this file.
+-- Prerequisite: database INSURANCE_DB and warehouse COMPUTE_WH must already exist.
+-- WARNING: CREATE OR REPLACE TABLE drops existing tables and their data. Use only in a demo/test database.
+-- ACCOUNTADMIN is used here only to keep the demo simple; in a real account use a least-privilege role.
 USE ROLE ACCOUNTADMIN;
 USE WAREHOUSE COMPUTE_WH;
 USE DATABASE INSURANCE_DB;
